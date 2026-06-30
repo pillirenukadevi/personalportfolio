@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization Meta Tags -->
+    <title>Projects & Certifications | Renuka Devi - Code Portfolio</title>
+    <meta name="description" content="Explore software engineering projects and professional certifications of Renuka Devi. Includes Java systems, web apps, and hackathons.">
+    <meta name="keywords" content="Renuka Devi, Projects, Certifications, Java System, Web Development, Hackathon, Python Certificate, MySQL">
+    <meta name="author" content="Renuka Devi">
+    <link rel="canonical" href="projects.html">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects & Certifications | Renuka Devi - Code Portfolio">
+    <meta property="og:description" content="Browse through the academic systems, AI chatbots, and certifications of IT Student Renuka Devi.">
+    <meta property="og:image" content="images/profile.jpeg">
+    <meta property="og:url" content="projects.html">
+
+    <!-- Font Awesome Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style sheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Specific Styles for Project Gradients */
+        .project-img-fallback {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            color: var(--white);
+            background: linear-gradient(135deg, #0EA5E9, #38BDF8, #E0F7FF);
+            text-shadow: 0 4px 10px rgba(17, 24, 39, 0.15);
+        }
+        .proj-grad-java { background: linear-gradient(135deg, #111827, #1e293b, #38BDF8); }
+        .proj-grad-web { background: linear-gradient(135deg, #38BDF8, #0ea5e9, #e0f2fe); }
+        .proj-grad-ai { background: linear-gradient(135deg, #6366f1, #38BDF8, #111827); }
+    </style>
+</head>
+<body>
+
+    <!-- Accessibility: Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Background Decorative Animated Blobs -->
+    <div class="bg-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="index.html" class="logo" aria-label="Renuka Devi Home">
+                Renuka<span>Devi</span>
+            </a>
+            
+            <button class="hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle Navigation Menu">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="about.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="projects.html#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="about.html#resume" class="nav-link">Resume</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <!-- Projects Section -->
+        <section id="projects" class="reveal" aria-labelledby="projects-heading">
+            <div class="section-header">
+                <h1 id="projects-heading" class="section-title">My Projects</h1>
+                <p class="section-subtitle">A curated showcase of academic applications and software systems I built using Java, Python, and modern web tech stack.</p>
+            </div>
+
+            <!-- Tab Filters -->
+            <div class="project-filters" role="tablist" aria-label="Project Category Filters">
+                <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all" aria-controls="projects-grid">All Projects</button>
+                <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web" aria-controls="projects-grid">Web Development</button>
+            </div>
+
+            <!-- Grid container -->
+            <div class="projects-grid" id="projects-grid">
+                
+                <!-- Project 1: Portfolio Website -->
+                <article class="project-card glass-card reveal" data-category="web">
+                    <div class="project-image-wrapper">
+                        <div class="project-img-fallback proj-grad-web" aria-hidden="true">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code on GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="index.html" class="overlay-link" aria-label="View Live Page"><i class="fa-solid fa-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h2 class="project-title">Personal Portfolio Website</h2>
+                        <p class="project-desc">A professional multi-page responsive web layout designed with vanilla CSS3 variables, scroll reveal animations, and accessible navigation hooks.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Semantic SEO</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="index.html" class="btn btn-primary btn-sm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;">
+                                <i class="fa-solid fa-play"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Weather Application -->
+                <article class="project-card glass-card reveal" data-category="web">
+                    <div class="project-image-wrapper">
+                        <div class="project-img-fallback proj-grad-web" aria-hidden="true">
+                            <i class="fa-solid fa-cloud-sun-rain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code on GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="overlay-link" aria-label="View Live Demo" onclick="alert('API simulation load.'); return false;"><i class="fa-solid fa-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h2 class="project-title">Weather Application</h2>
+                        <p class="project-desc">A stylish dashboard using public REST endpoints to query and fetch global real-time weather forecasts, humidity records, and dynamic background changes.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS Grid</span>
+                            <span class="tech-tag">OpenWeather API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="#" class="btn btn-primary btn-sm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;" onclick="alert('API simulation load.'); return false;">
+                                <i class="fa-solid fa-play"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Event Management System -->
+                <article class="project-card glass-card reveal" data-category="web">
+                    <div class="project-image-wrapper">
+                        <div class="project-img-fallback proj-grad-web" aria-hidden="true">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/pillirenukadevi/Eventmanagement" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code on GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="overlay-link" aria-label="View Live Demo" onclick="alert('Demo running. Connect database parameters.'); return false;"><i class="fa-solid fa-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h2 class="project-title">Event Management System</h2>
+                        <p class="project-desc">A full-featured platform designed to coordinate event bookings, schedule activities, register participants, and automate email notifications.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pillirenukadevi/Eventmanagement" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="#" class="btn btn-primary btn-sm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;" onclick="alert('Demo running. Connect database parameters.'); return false;">
+                                <i class="fa-solid fa-play"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="reveal" aria-labelledby="certs-heading">
+            <div class="section-header">
+                <h2 id="certs-heading" class="section-title">Certifications & Events</h2>
+                <p class="section-subtitle">Academic certifications and hackathon highlights confirming technical competency and industry exposure.</p>
+            </div>
+
+            <div class="certs-grid">
+                
+                <!-- Certificate 1: Basics of Python -->
+                <article class="cert-card glass-card reveal">
+                    <div class="cert-image-wrapper">
+                        <img src="images/cert-python.jpeg" alt="Infosys Springboard Basics of Python certificate awarded to Renuka Devi Pilli" class="cert-image">
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Basics of Python</h3>
+                        <p class="cert-org"><i class="fa-solid fa-certificate" aria-hidden="true"></i> Infosys Springboard</p>
+                        <p class="cert-date">Completed: February 27, 2025</p>
+                        <a href="images/cert-python.jpeg" target="_blank" class="btn btn-secondary cert-btn" aria-label="View Basics of Python Certificate image in a new tab">
+                            <i class="fa-solid fa-expand" aria-hidden="true"></i> View Certificate
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Certificate 2: Garuda Hackathon -->
+                <article class="cert-card glass-card reveal">
+                    <div class="cert-image-wrapper">
+                        <img src="images/cert-garuda.jpeg" alt="Garuda India Hackathon 2024 participation certificate awarded to P. Renuka Devi" class="cert-image">
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Garuda India Hackathon 2024</h3>
+                        <p class="cert-org"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Garuda Aerospace Pvt Ltd</p>
+                        <p class="cert-date">Completed: September 30, 2024</p>
+                        <a href="images/cert-garuda.jpeg" target="_blank" class="btn btn-secondary cert-btn" aria-label="View Garuda Hackathon Certificate image in a new tab">
+                            <i class="fa-solid fa-expand" aria-hidden="true"></i> View Certificate
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Certificate 3: GDG Event -->
+                <article class="cert-card glass-card reveal">
+                    <div class="cert-image-wrapper">
+                        <img src="images/cert-gdg.jpeg" alt="The Design Mindset UI/UX workshop participation certificate awarded to Pilli Renuka Devi by GDG" class="cert-image">
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">The Design Mindset UI/UX Workshop</h3>
+                        <p class="cert-org"><i class="fa-brands fa-google" aria-hidden="true"></i> Google Developer Group (GDG)</p>
+                        <p class="cert-date">Completed: December 19, 2025</p>
+                        <a href="images/cert-gdg.jpeg" target="_blank" class="btn btn-secondary cert-btn" aria-label="View Google Developer Group Certificate image in a new tab">
+                            <i class="fa-solid fa-expand" aria-hidden="true"></i> View Certificate
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>Renuka<span>Devi</span></h3>
+                <p class="footer-desc">
+                    Information Technology Student & Aspiring Full Stack Developer. Committed to constant learning and building user-centric, accessible software.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul class="footer-menu">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About Me</a></li>
+                    <li><a href="about.html#skills" class="footer-link">Skills</a></li>
+                    <li><a href="projects.html" class="footer-link">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Connect With Me</h4>
+                <div class="footer-social-icons">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Renuka Devi's GitHub Profile">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Renuka Devi's LinkedIn Profile">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:renukadevipilli6@gmail.com" class="footer-social-icon" aria-label="Send an email to Renuka Devi">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copyright">&copy; 2026 Renuka Devi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
